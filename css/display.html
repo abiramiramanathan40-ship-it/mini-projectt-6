@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css display properties</title>
+
+    <style>
+.block{
+    display: block;
+    background-color: blue;
+    margin: 10px;
+    padding: 10px;
+}
+.inline{
+display: inline;
+background-color: brown;
+margin: 10px;
+padding: 10px;
+}
+.inline-block{
+    display: inline-block;
+    width: 150px;
+    height: 10px;
+    background-color: chartreuse;
+    margin: 20px;
+    padding: 10px;
+}
+
+.flex{
+    display: flex;
+    background-color: crimson;
+    padding: 10px;
+
+}
+
+.flex div{
+    background-color: darkblue;
+    margin: 5px;
+    padding: 10px;
+    width: 300px;
+    height: 200px;
+    text-align: center;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(4,1 fr);
+    gap: 10px;
+    background-color: darkmagenta;
+    padding: 10px;
+}
+
+.grid div{
+    background-color: chocolate;
+    padding: 10px;
+    text-align: center;
+    margin: 10px;
+}
+
+.none{
+    display: none;
+}
+    </style>
+</head>
+<!-- 1.Block -->
+ <div class="block">
+    this is a block element
+
+ </div>
+ <div class="block">
+    This is a another block
+
+ </div>
+
+ <br>
+ <!-- 2.Inline -->
+  <span class="inline">This is a inline element</span>
+  <span class="inline">This is another inline element</span>
+  <br>
+  <!-- 3.Inline block  -->
+   <div class="inline-block">This is a inline-block</div>
+   <div class="inline-block">This is a another inline-block</div>
+   <br>
+
+   <!-- 4.Flex -->
+
+   <div class="flex">
+    <div>Item 1</div>
+    <div>Item 2</div>
+    <div>Item 3</div>
+    <div>Item 4</div>
+    <div>Item 5</div>
+    <div>Item 6</div>
+    <div>Item 7</div>
+    <div>Item 8</div>
+   </div>
+
+
+   <!-- 5.Grid -->
+
+   <div class="grid">
+<div>Item 1</div>
+<div>Item 2</div>
+<div>Item 3</div>
+<div>Item 4</div>
+<div>Item 5</div>
+<div>Item 6</div>
+<div>Item 7</div>
+<div>Item 8</div>
+   </div>
+    
+
+   <!-- 6.None -->
+    <div class="none">
+        <h1>I am none</h1>
+    </div>
+</body>
+</html>

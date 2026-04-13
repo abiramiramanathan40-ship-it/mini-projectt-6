@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Selectors</title>
+    <style>
+
+h1{
+    color: brown;
+    padding: 5px;
+    border:2px solid ;
+    border-radius: 10px;
+}
+#para{
+    font-family: cursive;
+}
+
+#text-h1{
+    border: 2px solid;
+    pad: 10px;
+}
+
+#tags, #h2tags, #h3tags,#h4tags{
+font-size: 3rem;
+color: blue;
+}
+
+#about h1{
+    color: crimson;
+}
+
+#about .text-h1{
+    color: darkred;
+}
+    </style>
+</head>
+<body>
+    <h1 id="text-h1">
+        Welcome to CSS Class Selector
+    </h1>
+<p id="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, repellendus dignissimos
+     est nulla autem natus sequi voluptates beatae earum, corporis enim tempora pariatur
+      modi architecto debitis doloribus, ullam inventore ut.</p>
+      <hr>
+
+      <div id="about">
+        <h1 id="text-h1">Welcome to div, h1</h1>
+        <p id="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit magnam aut
+             velit. Qui minima amet sunt blanditiis vitae placeat aliquam quas est fugiat
+              consequuntur eaque, ipsa soluta. Voluptatum, doloremque ut!</p>
+      </div>
+      <div id="tags">
+        <h2  id="h2 tag">
+            h2 tag
+        </h2>
+        <h3 id="h3 tag">
+            h3 tag
+        </h3>
+        <h4 id="h4 tag">
+            h4 tag
+        </h4>
+      </div>
+</body>
+</html>

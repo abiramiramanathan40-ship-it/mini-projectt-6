@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo selectors</title>
+    <style>
+a:hover{
+    color: rgb(73, 226, 43);
+}
+h1:hover{
+color: crimson;
+}
+
+button:active{
+    background-color: darkmagenta;
+}
+
+input:focus{
+    padding: 10px;
+    border-radius: 10px;
+    border: 4px solid red;
+}
+li:nth-child(2){
+    color: cyan;
+}
+
+li:nth-child(1){
+    color: darkblue;
+}
+
+li:not(:last-child){
+    margin: 15px;
+}
+
+li:last-child{
+    border: 1px solid;
+}
+
+input:disabled{
+    background-color: burlywood;
+}
+
+p::first-letter{
+    font-weight: bold;
+}
+
+p::first-line{
+    font-family: cursive;
+}
+
+p::before{
+    content: "note";
+    font-weight: 600;
+    color: darkred;
+}
+
+p::after{
+    content: "end";
+    font-weight: 600;
+    color: deeppink;
+}
+
+::selection{
+    background-color: cornsilk;
+}
+    </style>
+</head>
+<body>
+    pseudo-classes:
+
+    <div>
+        <h1>CSS pseudo classes</h1>
+        <p>This is a para use css element Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus fuga repellat
+             sint esse debitis similique explicabo illum autem quo provident tenetur asperiores totam magni earum minus officia,
+              consectetur laborum tempore?</p>
+    <ul> 
+<li>First item</li>
+<li>Second item</li>
+<li>Third item</li>
+<li>Fourth item</li>
+
+
+    </ul>
+
+    <a href="">hover on to this link</a>
+ <br>
+    <button>click me</button>
+    <br>
+    <br>
+    <input type="text" placeholder="focus on this input box"><br><br>
+    <input type="text" placeholder="This is input disabled" disabled><br><br>
+
+    <p>select the text from this para: Lorem, ipsum dolor sit amet consectetur adipisicing elit. Earum cum doloremque tenetur et
+         blanditiis sed error, non natus distinctio. Dolore ea dolor architecto dolorum assumenda id,
+          nemo libero atque provident?</p>
+    </div>
+        a:hover:changes the link color to red when hovered.
+        button:active:changes the button background-colornto yellow when it is being clicked
+        input:focus:Adds a blue border to the input field when it is focused
+        li:nth-child(2):change the color of the second list item to green 
+        li:not(:last-child):add a button margin to all list items expect the last one
+        input:disabled:change the background color of disabled input fields to light grey.
+        pseudo-elements:
+
+        p::first-line:make the first line of the paragraph background-color
+        p::first-letter:increase the size and changes the color of the first letter of paragraph
+        p::before:adds "note:" before the paragraph content
+        p::after:adds "[read more]" after the paragraph content
+        ::selection:changes the background and text color of selected text
+    
+</body>
+</html>

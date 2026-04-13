@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS positioning</title>
+
+
+
+    <style>
+
+
+        .cointainer{
+            position: relative;
+            border: 2px solid;
+            padding: 20px;
+            height: 500px;
+        }
+
+        .static-box{
+            position: static;
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+            margin-bottom: 10px;
+        }
+
+        .relative-box{
+            position: relative;
+            width: 100px;
+            height: 100px;
+            background-color: lightgreen;
+            margin-bottom: 10px;
+        }
+
+        .absolute-box{
+            position: absolute;
+            top: 63px;
+            width: 100px;
+            height: 100px;
+            background-color: bisque;
+            left: 50px;
+        }
+
+        .Fixed-box{
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            width: 100px;
+            height: 100px;
+            background-color: blueviolet;
+        }
+
+     .Sticky-box{
+        position: -webkit-sticky;
+        position: sticky;
+        top: 0;
+        width: 100%;
+        display: block;
+        background-color: brown;
+        padding: 10px;
+     }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="static-box">Static</div>
+        <div class="relative-box">Relative</div>
+        <div class="absolute-box">Absolute</div>
+
+        <div class="sticky-box">Sticky</div>
+    </div>
+<div class="Fixed-box">Fixed-box</div>
+    <hr>
+    <div><h2>Static : The element is positioned according to the normal flow of the document</h2></div>
+    <hr><br><br><br><br>
+    <div class="Sticky-box">Sticky header</div>
+    <div><h1>Relative: The element is positioned relative to its normal position setting the top,right,bottom
+         and left properties will cause it to be adjusted away from its normal position</h1></div>
+         <hr><br><br><br><br>
+         Absolute:The  element is positioned relative to its closest positioned ancestor(not static).
+         if there are no such ancestor,it uses the document body,and moves along with page scrolling
+         <hr><br><br><br><br>
+         fixed:The element is positioned relative to the viewpoint,which means it always stays in the
+          same place even if the page is scrolled
+          <hr><br><br><br><br>
+          Sticky:THe element is treated as relative positioned until it crosses a specified threshold,at which point 
+          it is treated as fixed positioned
+</body>
+</html>
